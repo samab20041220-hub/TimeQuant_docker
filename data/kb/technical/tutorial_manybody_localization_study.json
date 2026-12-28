@@ -1,0 +1,17 @@
+{
+  "title": "Tutorial: Many-Body Localization Study",
+  "content": "Tutorial: Many-Body Localization Study. Bridge: quspin, Feature: mbl. Difficulty: advanced. Learning objectives: Construct the disordered XXZ spin chain Hamiltonian using QuSpin Perform exact diagonalization to obtain the full energy spectrum Analyze level statistics using the adjacent gap ratio to distinguish ergodic and MBL phases Compute entanglement entropy scaling to identify area-law vs volume-law behavior Map the MBL phase transition as a function of disorder strength",
+  "tags": [
+    "quspin",
+    "mbl",
+    "quspin_mbl_001",
+    "many-body localization",
+    "exact diagonalization",
+    "spin chain",
+    "disorder",
+    "entanglement entropy",
+    "level statistics",
+    "quantum thermalization",
+    "SpinChain"
+  ]
+}

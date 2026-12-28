@@ -1,0 +1,19 @@
+{
+  "title": "Tutorial: Benchmarking Against TCAD Data",
+  "content": "Tutorial: Benchmarking Against TCAD Data. Bridge: nanotcad, Feature: benchmark. Difficulty: beginner. Learning objectives: Access the Nano-TCAD ViDES reference dataset library Retrieve and inspect reference band structures for nanomaterials Perform an independent band structure calculation for comparison Quantify agreement between computed and reference data using standard error metrics Interpret benchmarking results and identify sources of discrepancy",
+  "tags": [
+    "nanotcad",
+    "benchmark",
+    "nanotcad_benchmark",
+    "benchmarking",
+    "TCAD",
+    "reference_data",
+    "band_structure",
+    "validation",
+    "AGNR",
+    "MoS2",
+    "error_metrics",
+    "AGNR_7",
+    "MoS2_1L"
+  ]
+}

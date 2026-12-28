@@ -1,0 +1,2 @@
+{"ts": 1793361006.5941231, "event_type": "WORKER_STARTED", "source": "worker", "data": {"run_id": "tqremote-tkwant-multi_probe_pumping-a2f81f", "stage_index": 0, "bridge": "tkwant", "feature": "multi_probe_pumping", "formula": "Si", "pid": 1}}
+{"ts": 1793361007.5625021, "event_type": "WORKER_FINISHED", "source": "worker", "data": {"run_id": "tqremote-tkwant-multi_probe_pumping-a2f81f", "stage_index": 0, "status": "complete", "exit_code": 0, "result_path": "/workspace/tqremote-tkwant-multi_probe_pumping-a2f81f_stage0_result.json"}}

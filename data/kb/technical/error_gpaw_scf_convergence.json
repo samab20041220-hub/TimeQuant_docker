@@ -1,0 +1,10 @@
+{
+  "title": "Error: gpaw SCF Convergence",
+  "content": "GPAW SCF not converging: 1) Increase kpts density, 2) Use Fermi smearing (occupations=FermiDirac(0.1)), 3) Try LDA before PBE, 4) Check geometry for overlapping atoms.",
+  "tags": [
+    "gpaw",
+    "error",
+    "fix",
+    "scf convergence"
+  ]
+}

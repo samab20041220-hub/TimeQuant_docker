@@ -1,0 +1,1 @@
+{"bridge": "ase_tools", "feature": "eos", "formula": "Cu", "params": {"work_dir": "/workspace", "output_dir": "/workspace", "calc_dir": "/workspace", "_serialized_atoms": {"symbols": ["Cu"], "positions": [[0.0, 0.0, 0.0]], "cell": [[0.0, 1.8075, 1.8075], [1.8075, 0.0, 1.8075], [1.8075, 1.8075, 0.0]], "pbc": [true, true, true]}}}

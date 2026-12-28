@@ -1,0 +1,16 @@
+{
+  "title": "Tutorial: Silicon Band Structure from DFT",
+  "content": "Tutorial: Silicon Band Structure from DFT. Bridge: gpaw, Feature: ground_state. Difficulty: beginner. Learning objectives: Set up a silicon diamond cubic unit cell using ASE Perform a self-consistent field (SCF) calculation with GPAW Verify SCF convergence from total energy and density residuals Compute the electronic band structure along high-symmetry k-paths Extract the Kohn-Sham band gap and compare with experimental data",
+  "tags": [
+    "gpaw",
+    "ground_state",
+    "gpaw_si_bandstructure",
+    "DFT",
+    "band_structure",
+    "silicon",
+    "PBE",
+    "semiconductor",
+    "SCF",
+    "Si"
+  ]
+}

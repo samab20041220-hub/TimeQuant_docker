@@ -1,0 +1,9 @@
+{
+  "title": "GPAW Casida Usage",
+  "content": "Casida TDDFT in GPAW requires a converged LCAO ground state. Users often forget to increase the number of unoccupied bands (nbands). Recommended: nbands = 2 * n_valence.",
+  "tags": [
+    "gpaw",
+    "casida",
+    "nbands"
+  ]
+}

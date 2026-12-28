@@ -1,0 +1,36 @@
+SystemName	calc
+SystemLabel	calc
+DM.UseSaveDM	true
+SCFMustConverge	True
+Spin	non-polarized
+XC.functional	GGA
+XC.authors	PBE
+MeshCutoff	1360.5700000000002	eV
+PAO.EnergyShift	0.1	eV
+NumberOfSpecies	1
+NumberOfAtoms	1
+%block ChemicalSpecieslabel
+    1 14 Si.1 Si.1.psml
+%endblock ChemicalSpecieslabel
+%block PAO.BasisSizes
+    Si.1	DZP
+%endblock PAO.BasisSizes
+LatticeConstant	1.0 Ang
+%block LatticeVectors
+    12.0 0.0 0.0
+    0.0 12.0 0.0
+    0.0 0.0 12.0
+%endblock LatticeVectors
+AtomicCoordinatesFormat	Ang
+%block AtomicCoordinatesAndAtomicSpecies
+    6.0 6.0 6.0 1
+%endblock AtomicCoordinatesAndAtomicSpecies
+%block DM.InitSpin
+    1 2.00000000000000
+%endblock DM.InitSpin
+#KPoint grid
+%block kgrid_Monkhorst_Pack
+     1       0       0  0.0
+     0       1       0  0.0
+     0       0       1  0.0
+%endblock kgrid_Monkhorst_Pack

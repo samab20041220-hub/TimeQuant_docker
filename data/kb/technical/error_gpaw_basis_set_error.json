@@ -1,0 +1,10 @@
+{
+  "title": "Error: gpaw Basis Set Error",
+  "content": "GPAW basis not found: Ensure basis='dzp' or 'szp' for LCAO mode. PW mode uses mode=PW(ecut) instead.",
+  "tags": [
+    "gpaw",
+    "error",
+    "fix",
+    "basis set error"
+  ]
+}

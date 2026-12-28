@@ -1,0 +1,2 @@
+{"ts": 1793364532.1262035, "event_type": "WORKER_STARTED", "source": "worker", "data": {"run_id": "tqremote-mace-relax-bd1f63", "stage_index": 0, "bridge": "mace", "feature": "relax", "formula": "Si", "pid": 1}}
+{"ts": 1793364535.009525, "event_type": "WORKER_FINISHED", "source": "worker", "data": {"run_id": "tqremote-mace-relax-bd1f63", "stage_index": 0, "status": "complete", "exit_code": 0, "result_path": "/workspace/tqremote-mace-relax-bd1f63_stage0_result.json"}}

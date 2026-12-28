@@ -1,0 +1,10 @@
+{
+  "title": "Material params: BN",
+  "content": "Material: BN. Lattice constant: 2.5 \u00c5. Crystal system: hexagonal. Recommended k-grid: [8, 8, 1]. XC functional: PBE. Type: 2d.",
+  "tags": [
+    "BN",
+    "2d",
+    "parameters",
+    "lattice"
+  ]
+}

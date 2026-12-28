@@ -1,0 +1,2 @@
+{"ts": 1793364834.5338683, "event_type": "WORKER_STARTED", "source": "worker", "data": {"run_id": "tqremote-qe-scf-3000fc", "stage_index": 0, "bridge": "qe", "feature": "scf", "formula": "Si", "pid": 1}}
+{"ts": 1793364835.309407, "event_type": "WORKER_FINISHED", "source": "worker", "data": {"run_id": "tqremote-qe-scf-3000fc", "stage_index": 0, "status": "complete", "exit_code": 0, "result_path": "/workspace/tqremote-qe-scf-3000fc_stage0_result.json"}}

@@ -1,0 +1,18 @@
+{
+  "title": "Tutorial: Transmon Qubit Decoherence",
+  "content": "Tutorial: Transmon Qubit Decoherence. Bridge: qutip, Feature: lindblad. Difficulty: intermediate. Learning objectives: Construct the transmon Hamiltonian in the charge basis Model energy relaxation (T1) and pure dephasing (T2) using Lindblad operators Simulate Rabi oscillations under decoherence Analyze gate fidelity degradation from decoherence channels Understand the relationship between T1, T2, and qubit coherence",
+  "tags": [
+    "qutip",
+    "lindblad",
+    "qutip_transmon",
+    "transmon",
+    "qubit",
+    "decoherence",
+    "Lindblad",
+    "T1",
+    "T2",
+    "superconducting",
+    "open quantum systems",
+    "Transmon"
+  ]
+}

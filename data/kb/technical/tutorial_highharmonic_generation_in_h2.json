@@ -1,0 +1,16 @@
+{
+  "title": "Tutorial: High-Harmonic Generation in H2",
+  "content": "Tutorial: High-Harmonic Generation in H2. Bridge: octopus, Feature: hhg. Difficulty: advanced. Learning objectives: Set up a molecular system for real-time TDDFT propagation Define an intense laser pulse for strong-field interactions Compute the high-harmonic generation spectrum from dipole acceleration Identify the HHG cutoff energy using the three-step model relation E_cutoff = 3.17*Up + Ip",
+  "tags": [
+    "octopus",
+    "hhg",
+    "octopus_hhg_001",
+    "HHG",
+    "RT-TDDFT",
+    "attosecond",
+    "strong-field",
+    "nonlinear optics",
+    "ultrafast dynamics",
+    "H2"
+  ]
+}

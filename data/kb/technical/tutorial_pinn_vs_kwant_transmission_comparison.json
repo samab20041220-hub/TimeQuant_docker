@@ -1,0 +1,18 @@
+{
+  "title": "Tutorial: PINN vs Kwant Transmission Comparison",
+  "content": "Tutorial: PINN vs Kwant Transmission Comparison. Bridge: pinn, Feature: transport. Difficulty: intermediate. Learning objectives: Set up a physics-informed neural network for quantum transport Train the PINN on a discretized energy grid with physics-based loss terms Compute the transmission function T(E) using the trained PINN Run a reference Kwant calculation for the same system Quantitatively compare PINN predictions with exact Kwant results Evaluate the accuracy-speed tradeoff of the PINN approach",
+  "tags": [
+    "pinn",
+    "transport",
+    "pinn_benchmark",
+    "PINN",
+    "neural network",
+    "machine learning",
+    "quantum transport",
+    "transmission",
+    "Kwant",
+    "benchmark",
+    "surrogate model",
+    "Si"
+  ]
+}

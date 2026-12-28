@@ -1,0 +1,16 @@
+{
+  "title": "Tutorial: DL-Accelerated Self-Energy Prediction",
+  "content": "Tutorial: DL-Accelerated Self-Energy Prediction. Bridge: deepgreen, Feature: self_energy. Difficulty: advanced. Learning objectives: Construct a tight-binding Hamiltonian for crystalline silicon Use a deep learning model to predict the retarded self-energy Solve the Dyson equation to obtain the retarded Green's function Extract transmission coefficients and compare accuracy against direct NEGF Quantify computational speedup from DL-accelerated self-energy evaluation",
+  "tags": [
+    "deepgreen",
+    "self_energy",
+    "deepgreen_negf_001",
+    "NEGF",
+    "deep learning",
+    "self-energy",
+    "Green's function",
+    "quantum transport",
+    "machine learning",
+    "Si"
+  ]
+}

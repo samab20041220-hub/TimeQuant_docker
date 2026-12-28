@@ -1,0 +1,2 @@
+{"ts": 1793364538.1690092, "event_type": "WORKER_STARTED", "source": "worker", "data": {"run_id": "tqremote-hetdb-query-e57dd4", "stage_index": 0, "bridge": "hetdb", "feature": "query", "formula": "MoS2", "pid": 1}}
+{"ts": 1793364538.8825815, "event_type": "WORKER_FINISHED", "source": "worker", "data": {"run_id": "tqremote-hetdb-query-e57dd4", "stage_index": 0, "status": "complete", "exit_code": 0, "result_path": "/workspace/tqremote-hetdb-query-e57dd4_stage0_result.json"}}

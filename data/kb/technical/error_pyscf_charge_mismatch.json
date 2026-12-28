@@ -1,0 +1,10 @@
+{
+  "title": "Error: pyscf Charge Mismatch",
+  "content": "PySCF charge/spin error: Ensure mol.charge and mol.spin are consistent. For radicals, set spin=1 (not 2).",
+  "tags": [
+    "pyscf",
+    "error",
+    "fix",
+    "charge mismatch"
+  ]
+}

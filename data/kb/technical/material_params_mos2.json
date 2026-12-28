@@ -1,0 +1,10 @@
+{
+  "title": "Material params: MoS2",
+  "content": "Material: MoS2. Lattice constant: 3.16 \u00c5. Crystal system: hexagonal. Recommended k-grid: [8, 8, 1]. XC functional: PBE. Type: 2d.",
+  "tags": [
+    "MoS2",
+    "2d",
+    "parameters",
+    "lattice"
+  ]
+}

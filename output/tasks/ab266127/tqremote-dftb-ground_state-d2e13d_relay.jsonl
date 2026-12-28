@@ -1,0 +1,2 @@
+{"ts": 1793364278.671559, "event_type": "WORKER_STARTED", "source": "worker", "data": {"run_id": "tqremote-dftb-ground_state-d2e13d", "stage_index": 0, "bridge": "dftb", "feature": "ground_state", "formula": "Si", "pid": 1}}
+{"ts": 1793364279.3881264, "event_type": "WORKER_FINISHED", "source": "worker", "data": {"run_id": "tqremote-dftb-ground_state-d2e13d", "stage_index": 0, "status": "complete", "exit_code": 0, "result_path": "/workspace/tqremote-dftb-ground_state-d2e13d_stage0_result.json"}}

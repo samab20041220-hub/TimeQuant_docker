@@ -1,0 +1,17 @@
+{
+  "title": "Tutorial: Excitonic Physics in MoSe2",
+  "content": "Tutorial: Excitonic Physics in MoSe2. Bridge: yambo, Feature: bse. Difficulty: intermediate. Learning objectives: Compute the DFT ground state of monolayer MoSe2 Apply GW corrections to obtain quasiparticle energies Construct and solve the Bethe-Salpeter equation for optical excitations Extract exciton binding energies and compare with experimental values Understand the role of electron-hole interaction in 2D semiconductors",
+  "tags": [
+    "yambo",
+    "bse",
+    "yambo_excitons",
+    "excitons",
+    "BSE",
+    "GW",
+    "TMD",
+    "MoSe2",
+    "optical properties",
+    "many-body perturbation theory",
+    "MoSe2"
+  ]
+}

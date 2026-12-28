@@ -1,0 +1,2 @@
+{"ts": 1793364481.1834116, "event_type": "WORKER_STARTED", "source": "worker", "data": {"run_id": "tqremote-kwant-conductance-37b672", "stage_index": 0, "bridge": "kwant", "feature": "conductance", "formula": "Si", "pid": 1}}
+{"ts": 1793364482.5040781, "event_type": "WORKER_FINISHED", "source": "worker", "data": {"run_id": "tqremote-kwant-conductance-37b672", "stage_index": 0, "status": "complete", "exit_code": 0, "result_path": "/workspace/tqremote-kwant-conductance-37b672_stage0_result.json"}}

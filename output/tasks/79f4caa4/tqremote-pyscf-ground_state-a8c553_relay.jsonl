@@ -1,0 +1,2 @@
+{"ts": 1793364520.1526458, "event_type": "WORKER_STARTED", "source": "worker", "data": {"run_id": "tqremote-pyscf-ground_state-a8c553", "stage_index": 0, "bridge": "pyscf", "feature": "ground_state", "formula": "H2", "pid": 1}}
+{"ts": 1793364520.6946158, "event_type": "WORKER_FINISHED", "source": "worker", "data": {"run_id": "tqremote-pyscf-ground_state-a8c553", "stage_index": 0, "status": "complete", "exit_code": 0, "result_path": "/workspace/tqremote-pyscf-ground_state-a8c553_stage0_result.json"}}

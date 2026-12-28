@@ -1,0 +1,2 @@
+{"ts": 1793271160.13629, "event_type": "WORKER_STARTED", "source": "worker", "data": {"run_id": "tqremote-openmx-dos-8f7f4c", "stage_index": 0, "bridge": "openmx", "feature": "dos", "formula": "Si", "pid": 1}}
+{"ts": 1793271172.3139584, "event_type": "WORKER_FINISHED", "source": "worker", "data": {"run_id": "tqremote-openmx-dos-8f7f4c", "stage_index": 0, "status": "complete", "exit_code": 0, "result_path": "/workspace/tqremote-openmx-dos-8f7f4c_stage0_result.json"}}

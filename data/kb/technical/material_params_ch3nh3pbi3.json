@@ -1,0 +1,10 @@
+{
+  "title": "Material params: CH3NH3PbI3",
+  "content": "Material: CH3NH3PbI3. Lattice constant: 6.33 \u00c5. Crystal system: cubic. Recommended k-grid: [4, 4, 4]. XC functional: PBE. Type: crystal.",
+  "tags": [
+    "CH3NH3PbI3",
+    "crystal",
+    "parameters",
+    "lattice"
+  ]
+}

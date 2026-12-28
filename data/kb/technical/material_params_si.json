@@ -1,0 +1,10 @@
+{
+  "title": "Material params: Si",
+  "content": "Material: Si. Lattice constant: 5.43 \u00c5. Crystal system: diamond. Recommended k-grid: [4, 4, 4]. XC functional: PBE. Type: crystal.",
+  "tags": [
+    "Si",
+    "crystal",
+    "parameters",
+    "lattice"
+  ]
+}

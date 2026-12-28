@@ -1,0 +1,20 @@
+{
+  "title": "Tutorial: Solar Cell Material Discovery",
+  "content": "Tutorial: Solar Cell Material Discovery. Bridge: super_pipeline, Feature: twistronics. Difficulty: intermediate. Learning objectives: Define physically motivated screening criteria for solar absorber materials Compute and compare band gaps of candidate materials using DFT or surrogate models Apply the Shockley-Queisser efficiency limit to rank absorber candidates Perform high-throughput screening with band gap window filtering Generate a ranked candidate report with efficiency estimates",
+  "tags": [
+    "super_pipeline",
+    "twistronics",
+    "discovery_solar_001",
+    "solar cell",
+    "materials discovery",
+    "high-throughput screening",
+    "band gap",
+    "Shockley-Queisser",
+    "photovoltaics",
+    "machine learning",
+    "Si",
+    "GaAs",
+    "CdTe",
+    "CH3NH3PbI3"
+  ]
+}

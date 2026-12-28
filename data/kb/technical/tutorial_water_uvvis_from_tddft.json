@@ -1,0 +1,17 @@
+{
+  "title": "Tutorial: Water UV-Vis from TDDFT",
+  "content": "Tutorial: Water UV-Vis from TDDFT. Bridge: pyscf, Feature: ground_state. Difficulty: beginner. Learning objectives: Build a water molecule with correct equilibrium geometry Perform a ground-state DFT calculation with the B3LYP functional Compute excited-state energies and oscillator strengths via linear-response TDDFT Identify the dominant orbital transitions in each excitation Construct a simulated UV-Vis absorption spectrum from the excitation data",
+  "tags": [
+    "pyscf",
+    "ground_state",
+    "pyscf_water_spectrum",
+    "TDDFT",
+    "excited_states",
+    "UV-Vis",
+    "water",
+    "B3LYP",
+    "optical_spectrum",
+    "molecular",
+    "H2O"
+  ]
+}

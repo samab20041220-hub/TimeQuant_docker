@@ -1,0 +1,17 @@
+{
+  "title": "Tutorial: Photochemistry Surface Hopping",
+  "content": "Tutorial: Photochemistry Surface Hopping. Bridge: sharc, Feature: fssh. Difficulty: advanced. Learning objectives: Set up multi-state electronic structure calculations for ethylene excited states Generate initial conditions from Wigner sampling of the ground-state vibrational wavefunction Run fewest-switches surface hopping (FSSH) nonadiabatic dynamics trajectories Analyze hopping statistics and population transfer between electronic states Compute the photoisomerization quantum yield from trajectory ensemble statistics",
+  "tags": [
+    "sharc",
+    "fssh",
+    "sharc_photochem_001",
+    "surface hopping",
+    "FSSH",
+    "nonadiabatic dynamics",
+    "photochemistry",
+    "conical intersection",
+    "ethylene",
+    "photoisomerization",
+    "C2H4"
+  ]
+}

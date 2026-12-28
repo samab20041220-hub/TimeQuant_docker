@@ -1,0 +1,1 @@
+{"bridge": "models", "feature": "plasmon", "formula": "Ag", "params": {"work_dir": "/workspace", "output_dir": "/workspace", "calc_dir": "/workspace", "_serialized_atoms": {"symbols": ["Ag"], "positions": [[0.0, 0.0, 0.0]], "cell": [[0.0, 2.043, 2.043], [2.043, 0.0, 2.043], [2.043, 2.043, 0.0]], "pbc": [true, true, true]}}}

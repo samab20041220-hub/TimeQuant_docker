@@ -1,0 +1,10 @@
+{
+  "title": "Error: sisl No Hamiltonian",
+  "content": "Sisl: Hamiltonian not constructed. Call H.construct() with proper coupling parameters before transport calculation.",
+  "tags": [
+    "sisl",
+    "error",
+    "fix",
+    "no hamiltonian"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Error: wannier90 Disentanglement",
+  "content": "Wannier90 disentanglement not converging: Increase dis_num_iter, widen dis_froz_min/max window, or include more bands.",
+  "tags": [
+    "wannier90",
+    "error",
+    "fix",
+    "disentanglement"
+  ]
+}

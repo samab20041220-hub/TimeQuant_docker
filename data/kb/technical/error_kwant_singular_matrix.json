@@ -1,0 +1,10 @@
+{
+  "title": "Error: kwant Singular Matrix",
+  "content": "Kwant SingularMatrix: Lead lattice doesn't match scattering region. Ensure leads use the same lattice object and correct translational symmetry vector.",
+  "tags": [
+    "kwant",
+    "error",
+    "fix",
+    "singular matrix"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Error: pyscf Linear Dependency",
+  "content": "PySCF linear dependency in basis: Reduce basis set size (cc-pVDZ instead of cc-pVTZ) or add linear_dep_threshold to .build().",
+  "tags": [
+    "pyscf",
+    "error",
+    "fix",
+    "linear dependency"
+  ]
+}

@@ -1,0 +1,2 @@
+{"ts": 1793367244.7650785, "event_type": "WORKER_STARTED", "source": "worker", "data": {"run_id": "tqremote-ase_tools-eos-34a736", "stage_index": 0, "bridge": "ase_tools", "feature": "eos", "formula": "Si", "pid": 1}}
+{"ts": 1793367245.7814796, "event_type": "WORKER_FINISHED", "source": "worker", "data": {"run_id": "tqremote-ase_tools-eos-34a736", "stage_index": 0, "status": "complete", "exit_code": 0, "result_path": "/workspace/tqremote-ase_tools-eos-34a736_stage0_result.json"}}

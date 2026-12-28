@@ -1,0 +1,2 @@
+{"ts": 1793365917.4089096, "event_type": "WORKER_STARTED", "source": "worker", "data": {"run_id": "tqremote-yambo-bse-13d13c", "stage_index": 0, "bridge": "yambo", "feature": "bse", "formula": "Si", "pid": 1}}
+{"ts": 1793365918.5873168, "event_type": "WORKER_FINISHED", "source": "worker", "data": {"run_id": "tqremote-yambo-bse-13d13c", "stage_index": 0, "status": "complete", "exit_code": 0, "result_path": "/workspace/tqremote-yambo-bse-13d13c_stage0_result.json"}}

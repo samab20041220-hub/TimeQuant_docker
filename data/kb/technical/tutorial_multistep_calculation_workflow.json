@@ -1,0 +1,20 @@
+{
+  "title": "Tutorial: Multi-Step Calculation Workflow",
+  "content": "Tutorial: Multi-Step Calculation Workflow. Bridge: pyiron, Feature: workflow. Difficulty: intermediate. Learning objectives: Create and organize a pyiron project for multi-step calculations Run geometry relaxation to obtain equilibrium structures Perform molecular dynamics simulations with EAM potentials Analyze MD trajectories for thermodynamic and structural properties Chain multiple calculation steps into an automated workflow",
+  "tags": [
+    "pyiron",
+    "workflow",
+    "pyiron_workflow",
+    "pyiron",
+    "workflow",
+    "molecular dynamics",
+    "geometry relaxation",
+    "EAM",
+    "LAMMPS",
+    "Cu",
+    "Al",
+    "automation",
+    "Cu",
+    "Al"
+  ]
+}

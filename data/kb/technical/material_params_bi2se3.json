@@ -1,0 +1,10 @@
+{
+  "title": "Material params: Bi2Se3",
+  "content": "Material: Bi2Se3. Lattice constant: 4.14 \u00c5. Crystal system: rhombohedral. Recommended k-grid: [6, 6, 6]. XC functional: PBE. Type: crystal.",
+  "tags": [
+    "Bi2Se3",
+    "crystal",
+    "parameters",
+    "lattice"
+  ]
+}

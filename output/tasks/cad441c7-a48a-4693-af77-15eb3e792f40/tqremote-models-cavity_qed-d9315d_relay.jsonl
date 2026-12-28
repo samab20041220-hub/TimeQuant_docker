@@ -1,0 +1,2 @@
+{"ts": 1793263830.7026346, "event_type": "WORKER_STARTED", "source": "worker", "data": {"run_id": "tqremote-models-cavity_qed-d9315d", "stage_index": 0, "bridge": "models", "feature": "cavity_qed", "formula": "Si", "pid": 1}}
+{"ts": 1793263833.592334, "event_type": "WORKER_FINISHED", "source": "worker", "data": {"run_id": "tqremote-models-cavity_qed-d9315d", "stage_index": 0, "status": "complete", "exit_code": 0, "result_path": "/workspace/tqremote-models-cavity_qed-d9315d_stage0_result.json"}}

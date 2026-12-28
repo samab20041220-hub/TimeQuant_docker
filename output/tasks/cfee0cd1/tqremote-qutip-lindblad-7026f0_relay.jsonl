@@ -1,0 +1,2 @@
+{"ts": 1793363617.589255, "event_type": "WORKER_STARTED", "source": "worker", "data": {"run_id": "tqremote-qutip-lindblad-7026f0", "stage_index": 0, "bridge": "qutip", "feature": "lindblad", "formula": "Si", "pid": 1}}
+{"ts": 1793363618.7917037, "event_type": "WORKER_FINISHED", "source": "worker", "data": {"run_id": "tqremote-qutip-lindblad-7026f0", "stage_index": 0, "status": "complete", "exit_code": 0, "result_path": "/workspace/tqremote-qutip-lindblad-7026f0_stage0_result.json"}}

@@ -1,0 +1,10 @@
+{
+  "title": "Material params: H2O",
+  "content": "Material: H2O. XC functional: B3LYP. Basis set: 6-31g*. Type: molecule.",
+  "tags": [
+    "H2O",
+    "molecule",
+    "parameters",
+    "lattice"
+  ]
+}

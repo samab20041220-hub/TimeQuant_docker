@@ -1,0 +1,2 @@
+{"ts": 1793367282.561395, "event_type": "WORKER_STARTED", "source": "worker", "data": {"run_id": "tqremote-ase_tools-eos-7ab128", "stage_index": 0, "bridge": "ase_tools", "feature": "eos", "formula": "Cu", "pid": 1}}
+{"ts": 1793367283.8303165, "event_type": "WORKER_FINISHED", "source": "worker", "data": {"run_id": "tqremote-ase_tools-eos-7ab128", "stage_index": 0, "status": "complete", "exit_code": 0, "result_path": "/workspace/tqremote-ase_tools-eos-7ab128_stage0_result.json"}}

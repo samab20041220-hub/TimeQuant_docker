@@ -1,0 +1,9 @@
+{
+  "title": "Kwant Transmission Error",
+  "content": "SingularMatrix error in Kwant often indicates a decoupled lead. Check that the lead's lattice matches the scattering region perfectly.",
+  "tags": [
+    "kwant",
+    "error",
+    "transmission"
+  ]
+}

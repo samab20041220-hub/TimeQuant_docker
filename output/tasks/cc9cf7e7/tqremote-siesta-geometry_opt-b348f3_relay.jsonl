@@ -1,0 +1,2 @@
+{"ts": 1793364179.2858481, "event_type": "WORKER_STARTED", "source": "worker", "data": {"run_id": "tqremote-siesta-geometry_opt-b348f3", "stage_index": 0, "bridge": "siesta", "feature": "geometry_opt", "formula": "Si", "pid": 1}}
+{"ts": 1793364180.7389977, "event_type": "WORKER_FINISHED", "source": "worker", "data": {"run_id": "tqremote-siesta-geometry_opt-b348f3", "stage_index": 0, "status": "complete", "exit_code": 0, "result_path": "/workspace/tqremote-siesta-geometry_opt-b348f3_stage0_result.json"}}

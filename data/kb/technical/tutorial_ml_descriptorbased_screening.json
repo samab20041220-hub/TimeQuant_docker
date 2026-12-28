@@ -1,0 +1,21 @@
+{
+  "title": "Tutorial: ML Descriptor-Based Screening",
+  "content": "Tutorial: ML Descriptor-Based Screening. Bridge: matminer, Feature: composition_features. Difficulty: beginner. Learning objectives: Generate composition-based descriptors for a single material using Matminer featurizers Apply batch featurization across a dataset of diverse materials Understand the physical meaning of Magpie descriptors and their statistical aggregations Screen candidate materials by filtering on descriptor values Rank materials by a target property using descriptor-based scoring",
+  "tags": [
+    "matminer",
+    "composition_features",
+    "matminer_screening",
+    "machine_learning",
+    "materials_screening",
+    "descriptors",
+    "Magpie",
+    "featurization",
+    "composition",
+    "high_throughput",
+    "Si",
+    "GaAs",
+    "MoS2",
+    "Cu",
+    "Pt"
+  ]
+}

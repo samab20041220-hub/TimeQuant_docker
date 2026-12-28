@@ -1,0 +1,2 @@
+{"ts": 1793364320.753818, "event_type": "WORKER_STARTED", "source": "worker", "data": {"run_id": "tqremote-models-plasmon-c28cd4", "stage_index": 0, "bridge": "models", "feature": "plasmon", "formula": "Ag", "pid": 1}}
+{"ts": 1793364321.5672088, "event_type": "WORKER_FINISHED", "source": "worker", "data": {"run_id": "tqremote-models-plasmon-c28cd4", "stage_index": 0, "status": "complete", "exit_code": 0, "result_path": "/workspace/tqremote-models-plasmon-c28cd4_stage0_result.json"}}

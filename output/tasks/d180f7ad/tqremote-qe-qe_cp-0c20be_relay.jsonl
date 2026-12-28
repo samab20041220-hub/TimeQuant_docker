@@ -1,0 +1,2 @@
+{"ts": 1793271406.00361, "event_type": "WORKER_STARTED", "source": "worker", "data": {"run_id": "tqremote-qe-qe_cp-0c20be", "stage_index": 0, "bridge": "qe", "feature": "qe_cp", "formula": "Si", "pid": 1}}
+{"ts": 1793271407.0260546, "event_type": "WORKER_FINISHED", "source": "worker", "data": {"run_id": "tqremote-qe-qe_cp-0c20be", "stage_index": 0, "status": "complete", "exit_code": 0, "result_path": "/workspace/tqremote-qe-qe_cp-0c20be_stage0_result.json"}}

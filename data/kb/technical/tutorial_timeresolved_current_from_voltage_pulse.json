@@ -1,0 +1,17 @@
+{
+  "title": "Tutorial: Time-Resolved Current from Voltage Pulse",
+  "content": "Tutorial: Time-Resolved Current from Voltage Pulse. Bridge: tkwant, Feature: pulse. Difficulty: intermediate. Learning objectives: Construct a 1D tight-binding chain as a minimal transport model Define and apply a time-dependent voltage pulse to a lead Compute the transient current response using Tkwant Analyze the relationship between pulse shape and current transients Calculate the total charge transferred during a voltage pulse",
+  "tags": [
+    "tkwant",
+    "pulse",
+    "tkwant_pulse",
+    "time-dependent transport",
+    "voltage pulse",
+    "Tkwant",
+    "graphene nanoribbon",
+    "transient current",
+    "Landauer-Buttiker",
+    "tight-binding",
+    "C"
+  ]
+}

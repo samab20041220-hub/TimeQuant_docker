@@ -1,0 +1,2 @@
+{"ts": 1793367328.3056912, "event_type": "WORKER_STARTED", "source": "worker", "data": {"run_id": "tqremote-atomistics-eos-a0da5d", "stage_index": 0, "bridge": "atomistics", "feature": "eos", "formula": "Cu", "pid": 1}}
+{"ts": 1793367329.551818, "event_type": "WORKER_FINISHED", "source": "worker", "data": {"run_id": "tqremote-atomistics-eos-a0da5d", "stage_index": 0, "status": "complete", "exit_code": 0, "result_path": "/workspace/tqremote-atomistics-eos-a0da5d_stage0_result.json"}}

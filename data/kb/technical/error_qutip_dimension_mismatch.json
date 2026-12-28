@@ -1,0 +1,10 @@
+{
+  "title": "Error: qutip Dimension Mismatch",
+  "content": "QuTiP dimension error: All operators must share the same Hilbert space dimensions. Use tensor() for composite systems.",
+  "tags": [
+    "qutip",
+    "error",
+    "fix",
+    "dimension mismatch"
+  ]
+}

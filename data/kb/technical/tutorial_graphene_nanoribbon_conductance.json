@@ -1,0 +1,17 @@
+{
+  "title": "Tutorial: Graphene Nanoribbon Conductance",
+  "content": "Tutorial: Graphene Nanoribbon Conductance. Bridge: sisl, Feature: transmission. Difficulty: beginner. Learning objectives: Construct armchair and zigzag graphene nanoribbons using sisl geometry tools Build a nearest-neighbor tight-binding Hamiltonian for graphene Compute the energy-dependent transmission function T(E) using Green's functions Relate transmission to conductance via the Landauer formula Investigate the effect of ribbon width and edge type on electronic transport",
+  "tags": [
+    "sisl",
+    "transmission",
+    "sisl_graphene_transport",
+    "transport",
+    "graphene",
+    "nanoribbon",
+    "tight-binding",
+    "Landauer",
+    "Green_function",
+    "NEGF",
+    "C"
+  ]
+}

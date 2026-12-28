@@ -1,0 +1,10 @@
+{
+  "title": "Material params: Cu",
+  "content": "Material: Cu. Lattice constant: 3.61 \u00c5. Crystal system: fcc. Recommended k-grid: [8, 8, 8]. XC functional: PBE. Type: crystal.",
+  "tags": [
+    "Cu",
+    "crystal",
+    "parameters",
+    "lattice"
+  ]
+}

@@ -1,0 +1,2 @@
+{"ts": 1793364526.1477985, "event_type": "WORKER_STARTED", "source": "worker", "data": {"run_id": "tqremote-phonopy-band_structure-e9ae40", "stage_index": 0, "bridge": "phonopy", "feature": "band_structure", "formula": "Si", "pid": 1}}
+{"ts": 1793364527.740419, "event_type": "WORKER_FINISHED", "source": "worker", "data": {"run_id": "tqremote-phonopy-band_structure-e9ae40", "stage_index": 0, "status": "complete", "exit_code": 0, "result_path": "/workspace/tqremote-phonopy-band_structure-e9ae40_stage0_result.json"}}
