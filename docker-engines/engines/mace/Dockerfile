@@ -8,5 +8,7 @@ RUN useradd -u 1000 -m -s /bin/bash timequant \
 COPY common/entrypoint-wrapper.sh /usr/local/bin/entrypoint-wrapper.sh
 RUN chmod 755 /usr/local/bin/entrypoint-wrapper.sh
 USER timequant
+# the MACE-MP-0 weights are fetched at build time: containers may run without network
+RUN python3 -c "from mace.calculators import mace_mp; [mace_mp(model=m, device='cpu') for m in ('small', 'medium')]"
 WORKDIR /workspace
 ENTRYPOINT ["/usr/local/bin/entrypoint-wrapper.sh", "python3"]
