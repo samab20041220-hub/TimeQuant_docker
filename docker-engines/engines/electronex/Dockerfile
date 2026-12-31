@@ -1,6 +1,9 @@
 FROM python:3.10-slim
 ENV DEBIAN_FRONTEND=noninteractive
-RUN pip install --no-cache-dir electronex numpy scipy matplotlib cython
+# ELEQTRONeX (eXstatic) is a C++/AMReX code that this image does not build.
+# The PyPI package named "electronex" is an unrelated third-party project:
+# never install it.
+RUN pip install --no-cache-dir numpy scipy matplotlib
 RUN mkdir -p /workspace /opt/electronex
 RUN mkdir -p /workspace
 RUN useradd -u 1000 -m -s /bin/bash timequant \

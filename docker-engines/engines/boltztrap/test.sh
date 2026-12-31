@@ -1,5 +1,4 @@
 #!/bin/bash
-set -e
-echo "[Test] Verifying BoltzTraP2..."
-python3 -c "import BoltzTraP2; print('BoltzTraP2 OK')"
-echo "BoltzTraP2 OK" > output.log
+set -euo pipefail
+cd "$(dirname "$0")"
+python3 test/run.py

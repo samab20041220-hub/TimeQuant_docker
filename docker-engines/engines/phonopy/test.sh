@@ -1,5 +1,4 @@
 #!/bin/bash
-set -e
-echo "[Test] Verifying Phonopy..."
-python3 -c "import phonopy; print('Phonopy version:', phonopy.__version__)"
-echo "Phonopy OK" > output.log
+set -euo pipefail
+cd "$(dirname "$0")"
+python3 test/run.py
